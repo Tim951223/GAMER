@@ -1,0 +1,32 @@
+# Unreal generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+Build/
+*.target
+*.modules
+*.version
+
+# Logs and crash dumps
+*.log
+*.dmp
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
